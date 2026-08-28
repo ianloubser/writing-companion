@@ -1,18 +1,18 @@
 name = "writing-companion-api"
 main = "src/index.ts"
-compatibility_date = "2025-02-01"
+compatibility_date = "2024-03-20"
 compatibility_flags = ["nodejs_compat"]
 
+# Enable Workers AI binding
 [ai]
 binding = "AI"
 
+# D1 Database binding
 [[d1_databases]]
 binding = "DB"
-database_name = "writing-companion"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_name = "writing-companion-db"
+database_id = "SET_VIA_DASHBOARD" # Agent note: leave this as a placeholder string
 
 [vars]
-BETTER_AUTH_URL = "http://localhost:8787"
-# Replace with a long random string via `wrangler secret put BETTER_AUTH_SECRET`.
-BETTER_AUTH_SECRET = "dev-only-secret"
-TRUSTED_ORIGINS = "http://localhost:5173"
+# Agent note: BETTER_AUTH_SECRET must be set via `wrangler secret put` 
+# Do not hardcode secrets in this file.
